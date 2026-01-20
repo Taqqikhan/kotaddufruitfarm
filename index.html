@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kot Addu Fruit Farm | Premium Export Quality Mangoes</title>
+    <!-- Fixed Fonts -->
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+    <style>
+        :root {
+            --mango-gold: #FFB300;
+            --orchard-green: #2D5A27;
+            --soft-white: #fafafa;
+            --dark-text: #1a1a1a;
+        }
+
+        body { margin: 0; font-family: 'Poppins', sans-serif; color: var(--dark-text); background-color: var(--soft-white); scroll-behavior: smooth; }
+
+        /* Premium Nav */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background: white; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .logo { font-family: 'Playfair Display', serif; font-size: 1.6rem; color: var(--orchard-green); text-decoration: none; letter-spacing: 1px; }
+        nav a:not(.logo) { margin-left: 25px; text-decoration: none; color: var(--dark-text); font-weight: 500; transition: 0.3s; }
+        nav a:hover { color: var(--mango-gold); }
+
+        /* Hero Section with high-quality mango background */
+        .hero {
+            height: 85vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com'); 
+            background-size: cover; background-position: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; padding: 0 10%;
+        }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(2.5rem, 6vw, 4.5rem); margin-bottom: 15px; }
+        .hero p { font-size: 1.2rem; max-width: 600px; margin-bottom: 30px; font-weight: 300; }
+
+        .btn { background-color: var(--mango-gold); color: white; padding: 16px 45px; text-decoration: none; border-radius: 50px; font-weight: 600; transition: 0.3s; box-shadow: 0 4px 15px rgba(255,179,0,0.3); }
+        .btn:hover { background-color: var(--orchard-green); transform: translateY(-3px); }
+
+        /* Benefits Section */
+        .benefits { display: flex; justify-content: space-around; padding: 50px 5%; background: #fff; text-align: center; flex-wrap: wrap; }
+        .benefit-item { flex: 1; min-width: 250px; padding: 20px; }
+        .benefit-item h4 { color: var(--orchard-green); margin-bottom: 5px; }
+
+        /* Products Section */
+        .section { padding: 80px 5%; text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; margin-top: 50px; }
+        .product-card { background: white; padding: 25px; border-radius: 20px; box-shadow: 0 15px 40px rgba(0,0,0,0.04); transition: 0.4s; border: 1px solid #f0f0f0; }
+        .product-card:hover { transform: translateY(-15px); box-shadow: 0 20px 50px rgba(0,0,0,0.1); }
+        .product-card img { width: 100%; height: 250px; object-fit: cover; border-radius: 15px; margin-bottom: 20px; }
+        .price { font-size: 1.4rem; color: var(--orchard-green); font-weight: 700; margin: 15px 0; }
+
+        footer { background: #1a3317; color: rgba(255,255,255,0.8); padding: 60px 5%; text-align: center; }
+        .whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; box-shadow: 2px 2px 10px rgba(0,0,0,0.2); z-index: 1000; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">KOT ADDU FRUIT FARM</a>
+        <div>
+            <a href="#shop">Shop</a>
+            <a href="#about">Our Story</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>The Heritage of Kot Addu</h1>
+        <p>Experience the legendary sweetness of tree-ripened mangoes, delivered from our Indus-fed orchards directly to your doorstep.</p>
+        <a href="#shop" class="btn">VIEW THIS SEASON'S HARVEST</a>
+    </header>
+
+    <section class="benefits">
+        <div class="benefit-item">
+            <h4>🌳 100% Organic</h4>
+            <p>No Carbide. Naturally Ripened.</p>
+        </div>
+        <div class="benefit-item">
+            <h4>📦 Export Quality</h4>
+            <p>Premium 5-Ply Packaging.</p>
+        </div>
+        <div class="benefit-item">
+            <h4>🚚 Fast Delivery</h4>
+            <p>Farm to Home in 24-48 Hours.</p>
+        </div>
+    </section>
+
+    <section id="shop" class="section">
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.8rem; margin-bottom: 10px;">The Premium Collection</h2>
+        <p>Selection of our finest varieties, hand-picked for perfection.</p>
+        
+        <div class="grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="new 2.png" alt="Chaunsa">
+                <h3>White Chounsa (10kg)</h3>
+                <p>Intensely sweet with a rich aroma. The true King of Mangoes.</p>
+                <div class="price">Rs. 2,500</div>
+                <a href="https://wa.me" class="btn" style="padding: 12px 25px; display: inline-block;">Order via WhatsApp</a>
+            </div>
+
+             <!-- Product 2 -->
+            <div class="product-card">
+                <img src="Gemini_Generated_Image_9kafci9kafci9kaf.png" alt="Chaunsa">
+                <h3>Golden Sindhri (10kg)</h3>
+                <p>Intensely sweet with a rich aroma. The true King of Mangoes.</p>
+                <div class="price">Rs. 2,000</div>
+                <a href="https://wa.me" class="btn" style="padding: 12px 25px; display: inline-block;">Order via WhatsApp</a>
+            </div>
+
+             <!-- Product 3 -->
+            <div class="product-card">
+                <img src="Gemini_Generated_Image_bhxlepbhxlepbhxl.png" alt="Chaunsa">
+                <h3>Anwar Latoor (10kg)</h3>
+                <p>Intensely sweet with a rich aroma. The true King of Mangoes.</p>
+                <div class="price">Rs. 2,000</div>
+                <a href="https://wa.me" class="btn" style="padding: 12px 25px; display: inline-block;">Order via WhatsApp</a>
+            </div>
+
+             <!-- Product 4 -->
+            <div class="product-card">
+                <img src="mango 1.png" alt="Chaunsa">
+                <h3>Duseri (10kg)</h3>
+                <p>Intensely sweet with a rich aroma. The true King of Mangoes.</p>
+                <div class="price">Rs. 1,500</div>
+                <a href="https://wa.me" class="btn" style="padding: 12px 25px; display: inline-block;">Order via WhatsApp</a>
+            </div>
+
+             <!-- Product 5 -->
+            <div class="product-card">
+                <img src="mango 3.png" alt="Chaunsa">
+                <h3>Langra (10kg)</h3>
+                <p>Intensely sweet with a rich aroma. The true King of Mangoes.</p>
+                <div class="price">Rs. 1,500</div>
+                <a href="https://wa.me" class="btn" style="padding: 12px 25px; display: inline-block;">Order via WhatsApp</a>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <img src="Gemini_Generated_Image_yvqyoyyvqyoyyvqy (1).png" alt="Sindhri">
+                <h3>Serolli (10kg)</h3>
+                <p>Large, fiberless, and smooth. The pride of our farm.</p>
+                <div class="price">Rs. 1,500</div>
+                <a href="https://wa.me" class="btn" style="padding: 12px 25px; display: inline-block;">Order via WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <h2 style="font-family: 'Playfair Display', serif; color: white;">KOT ADDU FRUIT FARM</h2>
+        <p>Orchard Lane, Kot Addu, Punjab, Pakistan</p>
+        <p>Support: +92 334 6938798 | info@kotaddufruitfarm.com</p>
+        <div style="margin-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+            &copy; 2024 Kot Addu Fruit Farm. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me" class="whatsapp-float" target="_blank">
+        <span style="font-size: 1.2rem;">💬</span>
+    </a>
+
+</body>
+</html>
